@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "lldb",
+      "request": "launch",
+      "args": [],
+      "cwd": "/Users/miguel/Downloads/g32mpi-2/g32/omp/src",
+      "program": "/Users/miguel/Downloads/g32mpi-2/g32/omp/src/build/Debug/outDebug"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+.idea
+**/target/
+nohup.out
+cnv26-g08 KB/
+CNV_25_26_Project.pdf
+.venv/
+models/
